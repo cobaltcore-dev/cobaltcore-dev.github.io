@@ -2,4 +2,5 @@
 
 Redirects the former Thalamus documentation site
 <https://cobaltcore-dev.github.io/thalamus/> to its new home at
-<https://thalamus-ai.github.io/provider-native/>.
+<https://thalamus-ai.github.io/thalamus/>.
+
