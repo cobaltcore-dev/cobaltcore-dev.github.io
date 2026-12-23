@@ -4,10 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Thalamus documentation has moved</title>
-	<!--
-		The script allows to redirect to the specific pages on the new location, e.g. /getting-started, instead of landing page at '/'.
-		It’s most important for the blog posts, which were posted earlier with old links in social media. They are lost otherwise.
-	-->
+	<!-- Preserve legacy deep links when redirecting to the new site. -->
     <script>
       const rest = location.pathname.replace(/^\/(thalamus\/?)?((main|v\d+\.\d+\.\d+)(\/|$))?/, '');
       location.replace('https://thalamus-ai.github.io/thalamus/' + rest + location.search + location.hash);
