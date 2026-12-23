@@ -7,7 +7,8 @@
 	<!-- Preserve legacy deep links when redirecting to the new site. -->
     <script>
       const rest = location.pathname.replace(/^\/(thalamus\/?)?((main|v\d+\.\d+\.\d+)(\/|$))?/, '');
-      location.replace('https://thalamus-ai.github.io/thalamus/' + rest + location.search + location.hash);
+      const docs = rest && !/^(ipcei-cis-workshop(-2026)?|backend-hackathon-2026)(\/|$)/.test(rest) ? 'docs/' : '';
+      location.replace('https://thalamus-ai.github.io/thalamus/' + docs + rest + location.search + location.hash);
     </script>
     <noscript>
       <meta http-equiv="refresh" content="0; URL=https://thalamus-ai.github.io/thalamus/">
